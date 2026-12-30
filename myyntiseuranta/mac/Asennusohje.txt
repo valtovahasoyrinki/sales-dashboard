@@ -1,0 +1,23 @@
+MYYNTISEURANTA: ASENNUS
+
+1. Vedä "Myyntiseuranta" -kuvake Ohjelmat-kansion päälle.
+
+2. Avaa Ohjelmat-kansio ja kaksoisnapsauta sovellusta.
+   Ensimmäisellä kerralla Mac estää avaamisen, koska sovellus ei ole
+   App Storesta. Napsauta "Valmis" (älä siirrä roskakoriin) ja tee näin:
+   - Avaa Järjestelmäasetukset > Tietosuoja ja suojaus.
+   - Vieritä alas kohtaan, jossa mainitaan Myyntiseuranta.
+   - Napsauta "Avaa silti" ja vahvista salasanalla tai sormenjäljellä.
+   Tämä tehdään vain kerran.
+
+3. Kun sovellus on auki, sen kuvake näkyy Dockissa. Pidä se siellä:
+   napsauta kuvaketta hiiren oikealla painikkeella ja valitse
+   Valinnat > Pidä Dockissa.
+
+Myynnit tallentuvat tälle Macille, kansioon
+Kirjasto/Application Support/Myyntiseuranta.
+Ne säilyvät, vaikka sovellus päivitetään uuteen versioon.
+
+Sovellus tekee myynneistä automaattisesti varmuuskopion samalle Macille.
+Jos haluat kopion myös iCloud Driveen, ota se käyttöön sovelluksen
+Varmuuskopiot-sivulla. Samalla sivulla voit palauttaa kopion.
